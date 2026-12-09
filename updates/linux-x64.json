@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "latestVersion": "1.6.1",
+  "latestVersion": "1.6.2",
   "minimumSupportedVersion": "1.5.0",
-  "optionalMessage": "Koto 1.6.1 improves AI subtitle highlights and shows your remaining Highlights credits in Account settings.",
+  "optionalMessage": "Koto 1.6.2 makes AI highlights automatic, remembers episode highlights when switching subtitles, and fixes repeated media uploads during sync.",
   "requiredMessage": "Please update Koto to continue."
 }
