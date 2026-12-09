@@ -2,6 +2,6 @@
   "schemaVersion": 1,
   "latestVersion": "1.6.1",
   "minimumSupportedVersion": "1.5.0",
-  "optionalMessage": "Koto 1.6.1 upgrades subtitle recommendations with cleaner extraction, frequency-band personalization, default-on Jev filtering on Koto Cloud, and Account Highlights credit balance display.",
+  "optionalMessage": "Koto 1.6.1 improves AI subtitle highlights and shows your remaining Highlights credits in Account settings.",
   "requiredMessage": "Please update Koto to continue."
 }
